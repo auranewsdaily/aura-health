@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
+Disallow: /aura-health/404.html
+
+User-agent: AdsBot-Google
+Allow: /
 
 Sitemap: https://auranewsdaily.github.io/aura-health/sitemap.xml

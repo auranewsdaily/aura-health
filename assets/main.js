@@ -21,6 +21,7 @@
     frame.width = w; frame.height = h;
     frame.title = 'Advertisement';
     frame.setAttribute('scrolling', 'no');
+    frame.setAttribute('loading', 'lazy');
     frame.setAttribute('frameborder', '0');
     frame.style.cssText = 'border:0;display:block;margin:0 auto;max-width:100%';
     frame.srcdoc =
@@ -44,6 +45,7 @@
       var f = box.querySelector('iframe'); if (!f) return;
       var w = +box.dataset.w || f.width;
       var avail = box.clientWidth || w;
+      if (!box.clientWidth) { f.style.transform = 'none'; box.style.height = ''; return; }
       var s = Math.min(1, avail / w);
       f.style.transformOrigin = 'top center';
       f.style.transform = s < 1 ? 'scale(' + s + ')' : 'none';
