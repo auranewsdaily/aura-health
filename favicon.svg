@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Aura Health">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#12a37a"/><stop offset="1" stop-color="#0a5b46"/></linearGradient></defs>
+<rect width="64" height="64" rx="16" fill="url(#g)"/>
+<path d="M32 48s-14-8.6-14-18a8 8 0 0 1 14-5 8 8 0 0 1 14 5c0 9.4-14 18-14 18z" fill="#eafff6"/>
+<polyline points="18,33 25,33 29,26 34,40 39,33 46,33" fill="none" stroke="#0e7a5f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
